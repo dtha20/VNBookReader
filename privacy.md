@@ -1,8 +1,8 @@
 # Chính sách quyền riêng tư – VNBookReader
 
-**Ngày có hiệu lực:** [điền ngày phát hành chính sách]  
-**Nhà phát triển/đơn vị chịu trách nhiệm:** [điền tên cá nhân hoặc pháp nhân]  
-**Email liên hệ:** [điền email hỗ trợ quyền riêng tư]
+**Ngày có hiệu lực:** 26/12/2026
+**Nhà phát triển/đơn vị chịu trách nhiệm:** Đoàn Duy Thành
+**Email liên hệ:** dtha20@gmail.com
 
 Chính sách này áp dụng cho ứng dụng Android **VNBookReader** (`com.dtha20.vnbookreader`). Vui lòng điền các phần trong ngoặc vuông trước khi đưa chính sách lên một địa chỉ web công khai và gửi ứng dụng lên Google Play.
 
